@@ -1,0 +1,27 @@
+{
+  "id": "/project-awakening-personal/",
+  "name": "PROJECT AWAKENING · PERSONAL",
+  "short_name": "AWAKENING PERSONAL",
+  "description": "Hunter system de entrenamiento y progreso personal",
+  "lang": "es-MX",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080d18",
+  "theme_color": "#080d18",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
